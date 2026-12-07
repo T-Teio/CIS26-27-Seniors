@@ -3,7 +3,7 @@
 # Brief Description
 #
 # The 7-step process: 
-#   1. Understand the problem
+#   1. Understand the problem: inputs = , outputs = 
 #   2. Work an example by hand
 #   3. Pseudocode:
 #       Place pseudocode here...
