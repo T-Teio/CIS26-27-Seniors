@@ -9,5 +9,5 @@ else:
 print("Example 2:")
 EPSILON = 1E-14
 r = sqrt(2.0)
-if abs(r * r - 2.0) < EPSILON
+if abs(r * r - 2.0) < EPSILON:
     print("sqrt(2.0) squared is approximately 2.0")
