@@ -52,7 +52,7 @@ print("Give back: ", change_Dollar, "dollars ", change_Quarter, "quarters ", cha
 #CONCEPT QUESTIONS:
 #1. Total   | 126.26|
 #2. it is safer than working in dollars because the calculations are more exact and it is much harder to convert dollars into change than it is to convert pennies.
-#3. It always rounds up because +7 forces the number to be divisible by 8 and increases it by 1
+#3. It always rounds up because +7 forces the number to be divisible by 8 and increases the number by 1 causing it to round up
 #   3.1: 9
 #   3.2: 9
 #   3.3: 10
