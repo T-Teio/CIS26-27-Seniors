@@ -18,28 +18,30 @@ subTotal = math.ceil(pizzaToOrder * pizzaCost)
 subTotal_Cents =  math.ceil(subTotal * 100)
 taxAmount = (subTotal_Cents * SALESTAX)
 totalCost_Pennies = subTotal_Cents + taxAmount
-totalCost_Dollar = math.ceil(totalCost_Pennies / DOLLAR)
-totalCost_Quarter = math.ceil(totalCost_Pennies / QUARTER)
-totalCost_Dime = math.ceil(totalCost_Pennies / DIME)
-totalCost_Nickel = math.ceil(totalCost_Pennies / NICKEL)
+budget_Pennies = round(budget * 100)
+remaining_Pennies = budget_Pennies - totalCost_Pennies
+change_Dollar = int(remaining_Pennies // DOLLAR)
+remaining_Pennies = remaining_Pennies % DOLLAR
+change_Quarter = int(remaining_Pennies // QUARTER)
+remaining_Pennies = remaining_Pennies % QUARTER
+change_Dime = int(remaining_Pennies // DIME)
+remaining_Pennies = remaining_Pennies % DIME
+change_Nickel = int(remaining_Pennies // NICKEL)
+remaining_Pennies = int(remaining_Pennies % NICKEL)
 
-print("Organizer Name: ", name)
-print("Number of guests: ", guests)
-print("Slices per guest: ", slicesPerGuest)
-print("Price per pizza: %0.2f" % pizzaCost)
-print("Cash paid (Whole Dollars): $", budget)
 print("\n\n")
-print("PIZZA PARTY PLAN FOR ", name.upper)
+print("PIZZA PARTY PLAN FOR",name.upper())
 print(BORDER)
 print("Guests: ", guests)
 print("Slices needed: ", totalSlices)
 print("Leftover slices: ", leftOver)
 print("------------------------------------")
 print("Subtotal: %0.2f"% subTotal)
-print("Tax: %0.2f"% (taxAmount / DOLLAR))
-print("Total: %0.2f"% totalCost_Pennies / DOLLAR)
+print("Tax (8%): %0.2f"% (taxAmount / DOLLAR))
+print("Total: %0.2f"% (totalCost_Pennies / DOLLAR))
 print("Paid: %0.2f"% budget)
-print("Change: %0.2f"% budget - (totalCost_Pennies / DOLLAR))
+print("Change: %0.2f"% (budget - (totalCost_Pennies / DOLLAR)))
+print("Give back: ", change_Dollar, "dollars ", change_Quarter, "quarters ", change_Dime, "dimes ", change_Nickel, "nickels ", remaining_Pennies, "pennies.")
 
 
 
