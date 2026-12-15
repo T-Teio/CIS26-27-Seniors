@@ -48,3 +48,12 @@ print(f"{'Tax (8%):':<20}{taxAmount / DOLLAR:>16.2f}")
 print(f"{'Total:':<20}{totalCost_Pennies / DOLLAR:>16.2f}")
 print(f"{'Paid:':<20}{budget:>16.2f}")
 print("Give back: ", change_Dollar, "dollars ", change_Quarter, "quarters ", change_Dime, "dimes ", change_Nickel, "nickels ", remaining_Pennies, "pennies.")
+
+#CONCEPT QUESTIONS:
+#1. Total   | 126.26|
+#2. it is safer than working in dollars because the calculations are more exact and it is much harder to convert dollars into change than it is to convert pennies.
+#3. It always rounds up because +7 forces the number to be divisible by 8 and increases it by 1
+#   3.1: 9
+#   3.2: 9
+#   3.3: 10
+#5. (can't do number 4) Because one is an issue with binary/digital computers being incapable of percieving some specific numbers while the other is a bug and was an issue created by falty programming.
