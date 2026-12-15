@@ -1,3 +1,10 @@
+###
+# Pizza party project - How to: format and do calculations to make a nice looking reciept
+# Brief Description
+#
+#   Understand the problem: inputs =name, guests, slicesPerGuest, pizzaCost, budget , outputs =tax, totals, and change 
+#   Variables and constants: SLICESPERPIZZA, SALESTAX, DOLLAR, QUARTER, DIME, NICKEL
+
 import math
 SLICESPERPIZZA = 8
 SALESTAX = 0.08
@@ -5,7 +12,7 @@ DOLLAR = 100
 QUARTER = 25
 DIME = 10
 NICKEL = 5
-BORDER = "==============================================="
+BORDER = "======================================"
 name = input("Organizer name: ")
 guests = int(input("Number of guests: "))
 slicesPerGuest = int(input("Slices per guest: "))
@@ -30,23 +37,14 @@ change_Nickel = int(remaining_Pennies // NICKEL)
 remaining_Pennies = int(remaining_Pennies % NICKEL)
 
 print("\n\n")
-print("PIZZA PARTY PLAN FOR",name.upper())
+print("PIZZA PARTY PLAN FOR", name.upper())
 print(BORDER)
-print("Guests: ", guests)
-print("Slices needed: ", totalSlices)
-print("Leftover slices: ", leftOver)
-print("------------------------------------")
-print("Subtotal: %0.2f"% subTotal)
-print("Tax (8%): %0.2f"% (taxAmount / DOLLAR))
-print("Total: %0.2f"% (totalCost_Pennies / DOLLAR))
-print("Paid: %0.2f"% budget)
-print("Change: %0.2f"% (budget - (totalCost_Pennies / DOLLAR)))
+print(f"{'Guests:':<20}{guests:>16}")
+print(f"{'Slices needed:':<20}{totalSlices:>16}")
+print(f"{'Leftover slices:':<20}{leftOver:>16}")
+print("--------------------------------------")
+print(f"{'Subtotal:':<20}{subTotal:>16.2f}")
+print(f"{'Tax (8%):':<20}{taxAmount / DOLLAR:>16.2f}")
+print(f"{'Total:':<20}{totalCost_Pennies / DOLLAR:>16.2f}")
+print(f"{'Paid:':<20}{budget:>16.2f}")
 print("Give back: ", change_Dollar, "dollars ", change_Quarter, "quarters ", change_Dime, "dimes ", change_Nickel, "nickels ", remaining_Pennies, "pennies.")
-
-
-
-
-
-
-
-
